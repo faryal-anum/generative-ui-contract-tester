@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "generative-ui-contract-tester"
+version = "1.0.0"
+description = "Contract testing for generative UI: validate agent-generated UI specs (A2UI/OpenUI-style JSON component trees) for accessibility, unsafe actions, design-token compliance, data-binding safety and i18n readiness before they render."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Faryal Anum" }]
+keywords = [
+  "generative-ui", "ai-agents", "a2ui", "openui", "accessibility-testing",
+  "wcag", "design-tokens", "contract-testing", "ui-testing",
+  "software-testing", "llm", "validation",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Software Development :: User Interfaces",
+]
+dependencies = []
+
+[project.scripts]
+generative-ui-contract-tester = "generative_ui_contract_tester.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/faryal-anum/generative-ui-contract-tester"
+
+[tool.setuptools.packages.find]
+where = ["src"]
