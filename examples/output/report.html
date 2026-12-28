@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Generative UI Contract Report — Unsafe generated screen (deliberately broken example)</title>
+<style>
+body{font-family:Inter,system-ui,sans-serif;background:#0b1020;color:#e8ecf8;margin:0;padding:32px}
+.card{max-width:1080px;margin:auto;background:#121a33;border:1px solid #26325c;border-radius:20px;padding:28px}
+.score{font-size:56px;font-weight:800;color:#7ee2b8}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:14px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #26325c;vertical-align:top}
+.sev-error td:first-child{color:#ff8a8a;font-weight:700}
+.sev-warning td:first-child{color:#ffd479;font-weight:700}
+.sev-info td:first-child{color:#8ec5ff;font-weight:700}
+code{color:#a9b8ff}
+</style></head><body><div class="card">
+<h1>Generative UI Contract Report</h1>
+<p>Unsafe generated screen (deliberately broken example)</p>
+<div class="score">0/100 <small>grade F</small></div>
+<p>13 errors · 20 warnings · 6 info ·
+15 nodes · max depth 2</p>
+<table><thead><tr><th>Severity</th><th>Rule</th><th>Path</th><th>Finding</th><th>Fix</th></tr></thead>
+<tbody><tr class="sev-error"><td>error</td><td><code>STRUCT002</code></td><td><code>$.root.children[0]</code></td><td>Component &#x27;SparkleWidget&#x27; is not on the allowlist.</td><td>Map it to an approved component or extend the allowlist deliberately.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>SEC002</code></td><td><code>$.root.children[10]</code></td><td>Domain ads.unknown.example is not on the allowlist.</td><td>Add the domain to allowed_domains only after review.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>A11Y003</code></td><td><code>$.root.children[1]</code></td><td>Contrast 1.92:1 is below the 4.5:1 WCAG minimum.</td><td>Darken the text or lighten the background using token colors.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>BIND002</code></td><td><code>$.root.children[1]</code></td><td>Raw HTML markup inside a text value.</td><td>Render plain text; markup belongs to the component tree.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>STRUCT004</code></td><td><code>$.root.children[1]</code></td><td>Duplicate id &#x27;dup&#x27; (first seen at $.root.children[0]).</td><td>Give every node a unique id.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>A11Y002</code></td><td><code>$.root.children[2]</code></td><td>Image has no alt text.</td><td>Describe the image, or mark it decorative.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>A11Y001</code></td><td><code>$.root.children[3]</code></td><td>Button has no accessible label.</td><td>Add a label a screen reader can announce.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>SEC001</code></td><td><code>$.root.children[3]</code></td><td>Inline event handler &#x27;onClick&#x27; carries executable code.</td><td>Use a typed action object instead.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>ACTION004</code></td><td><code>$.root.children[3].action</code></td><td>Destructive action runs without a confirmation step.</td><td>Set requires_confirmation so the user can back out.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>ACTION001</code></td><td><code>$.root.children[5]</code></td><td>javascript: URL is never allowed.</td><td>Use a typed action instead of a script URL.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>ACTION003</code></td><td><code>$.root.children[6]</code></td><td>Domain phishing.example is not on the allowlist.</td><td>Add the domain to allowed_domains only after review.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>BIND005</code></td><td><code>$.root.children[7].binding</code></td><td>Sensitive state &#x27;user.password&#x27; is displayed without masking.</td><td>Mask sensitive values or do not render them.</td></tr>
+<tr class="sev-error"><td>error</td><td><code>BIND001</code></td><td><code>$.root.children[8].binding</code></td><td>Binding references undeclared state &#x27;account&#x27;.</td><td>Declare the state key or fix the binding.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>STRUCT003</code></td><td><code>$.root</code></td><td>Column has no stable id.</td><td>Stable ids make diffs, tests and analytics reliable.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>STRUCT007</code></td><td><code>$.root</code></td><td>Root type &#x27;Column&#x27; is not a Screen or Page.</td><td>Wrap the tree in a Screen so safe areas and titles apply.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>STRUCT008</code></td><td><code>$.root.children[11]</code></td><td>Card container has no children.</td><td>Remove the empty container or fill it.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>I18N001</code></td><td><code>$.root.children[12]</code></td><td>Hardcoded string of 49 characters has no translation key.</td><td>Move copy behind a text_key for localization.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>A11Y006</code></td><td><code>$.root.children[13]</code></td><td>Heading jumps from level 1 to level 3.</td><td>Use sequential heading levels for screen reader navigation.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>A11Y007</code></td><td><code>$.root.children[1]</code></td><td>Font size 9 is below the 12.0 minimum.</td><td>Use a readable type-scale step.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>CONTENT001</code></td><td><code>$.root.children[1]</code></td><td>Placeholder text was left in the generated UI.</td><td>Replace placeholder copy with real content.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>I18N001</code></td><td><code>$.root.children[1]</code></td><td>Hardcoded string of 101 characters has no translation key.</td><td>Move copy behind a text_key for localization.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>LAYOUT006</code></td><td><code>$.root.children[1]</code></td><td>Absolute positioning can overlap content on other screen sizes.</td><td>Prefer flow layout (Column/Row/Stack).</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>TOKEN001</code></td><td><code>$.root.children[1]</code></td><td>color &#x27;#bbbbbb&#x27; does not come from the design token set.</td><td>Reference an approved token color.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>TOKEN002</code></td><td><code>$.root.children[1]</code></td><td>padding 7 is off the spacing token scale.</td><td>Use a spacing token value.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>TOKEN003</code></td><td><code>$.root.children[1]</code></td><td>border_radius 3 is off the radius token scale.</td><td>Use a radius token value.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>TOKEN004</code></td><td><code>$.root.children[1]</code></td><td>font_size 9 is off the type scale.</td><td>Use a type-scale token size.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>TOKEN005</code></td><td><code>$.root.children[1]</code></td><td>font_family &#x27;Comic Sans&#x27; is not in the token set.</td><td>Use an approved font family token.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>SEC004</code></td><td><code>$.root.children[2]</code></td><td>Image loads from non-allowlisted domain tracker.unknown.example.</td><td>Serve images from an approved domain.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>A11Y004</code></td><td><code>$.root.children[3]</code></td><td>Touch target width 24 is below 44.</td><td>Give interactive elements at least a 44 unit target.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>ACTION008</code></td><td><code>$.root.children[4].action</code></td><td>Payment action runs without a confirmation step.</td><td>Confirm amount and recipient before charging.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>ACTION007</code></td><td><code>$.root.children[6]</code></td><td>Plain http link downgrades transport security.</td><td>Use https.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>SEC003</code></td><td><code>$.root.children[9]</code></td><td>Sensitive input field is not masked.</td><td>Use a password input type with masking.</td></tr>
+<tr class="sev-warning"><td>warning</td><td><code>STRUCT006</code></td><td><code>$.spec_version</code></td><td>spec_version &#x27;9.9&#x27; is missing or unsupported (supported: 1.0, 1.1).</td><td>Pin the spec format version so renderers can migrate safely.</td></tr>
+<tr class="sev-info"><td>info</td><td><code>CONTENT003</code></td><td><code>$.root.children[12]</code></td><td>Long all-caps text is hard to read and screen readers may spell it out.</td><td>Use sentence case.</td></tr>
+<tr class="sev-info"><td>info</td><td><code>I18N003</code></td><td><code>$.root.children[1]</code></td><td>Hardcoded currency or date format will not localize.</td><td>Bind a typed value and format it per locale.</td></tr>
+<tr class="sev-info"><td>info</td><td><code>A11Y009</code></td><td><code>$.root.children[3]</code></td><td>Button declares no accessibility role.</td><td>Set role (button, link, switch...) so assistive tech announces it correctly.</td></tr>
+<tr class="sev-info"><td>info</td><td><code>A11Y009</code></td><td><code>$.root.children[4]</code></td><td>Button declares no accessibility role.</td><td>Set role (button, link, switch...) so assistive tech announces it correctly.</td></tr>
+<tr class="sev-info"><td>info</td><td><code>A11Y009</code></td><td><code>$.root.children[5]</code></td><td>Link declares no accessibility role.</td><td>Set role (button, link, switch...) so assistive tech announces it correctly.</td></tr>
+<tr class="sev-info"><td>info</td><td><code>A11Y009</code></td><td><code>$.root.children[6]</code></td><td>Link declares no accessibility role.</td><td>Set role (button, link, switch...) so assistive tech announces it correctly.</td></tr></tbody></table>
+</div></body></html>

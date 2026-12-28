@@ -1,0 +1,368 @@
+{
+  "spec_id": "bad-generated-screen",
+  "title": "Unsafe generated screen (deliberately broken example)",
+  "source": "examples/bad-generated-screen.json",
+  "score": 0,
+  "grade": "F",
+  "node_count": 15,
+  "max_depth": 2,
+  "summary": {
+    "errors": 13,
+    "warnings": 20,
+    "info": 6,
+    "total": 39
+  },
+  "findings": [
+    {
+      "rule_id": "STRUCT002",
+      "severity": "error",
+      "category": "structure",
+      "path": "$.root.children[0]",
+      "message": "Component 'SparkleWidget' is not on the allowlist.",
+      "suggestion": "Map it to an approved component or extend the allowlist deliberately.",
+      "component": "SparkleWidget"
+    },
+    {
+      "rule_id": "SEC002",
+      "severity": "error",
+      "category": "security",
+      "path": "$.root.children[10]",
+      "message": "Domain ads.unknown.example is not on the allowlist.",
+      "suggestion": "Add the domain to allowed_domains only after review.",
+      "component": "WebView"
+    },
+    {
+      "rule_id": "A11Y003",
+      "severity": "error",
+      "category": "accessibility",
+      "path": "$.root.children[1]",
+      "message": "Contrast 1.92:1 is below the 4.5:1 WCAG minimum.",
+      "suggestion": "Darken the text or lighten the background using token colors.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "BIND002",
+      "severity": "error",
+      "category": "data-binding",
+      "path": "$.root.children[1]",
+      "message": "Raw HTML markup inside a text value.",
+      "suggestion": "Render plain text; markup belongs to the component tree.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "STRUCT004",
+      "severity": "error",
+      "category": "structure",
+      "path": "$.root.children[1]",
+      "message": "Duplicate id 'dup' (first seen at $.root.children[0]).",
+      "suggestion": "Give every node a unique id.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "A11Y002",
+      "severity": "error",
+      "category": "accessibility",
+      "path": "$.root.children[2]",
+      "message": "Image has no alt text.",
+      "suggestion": "Describe the image, or mark it decorative.",
+      "component": "Image"
+    },
+    {
+      "rule_id": "A11Y001",
+      "severity": "error",
+      "category": "accessibility",
+      "path": "$.root.children[3]",
+      "message": "Button has no accessible label.",
+      "suggestion": "Add a label a screen reader can announce.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "SEC001",
+      "severity": "error",
+      "category": "security",
+      "path": "$.root.children[3]",
+      "message": "Inline event handler 'onClick' carries executable code.",
+      "suggestion": "Use a typed action object instead.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "ACTION004",
+      "severity": "error",
+      "category": "action-safety",
+      "path": "$.root.children[3].action",
+      "message": "Destructive action runs without a confirmation step.",
+      "suggestion": "Set requires_confirmation so the user can back out.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "ACTION001",
+      "severity": "error",
+      "category": "action-safety",
+      "path": "$.root.children[5]",
+      "message": "javascript: URL is never allowed.",
+      "suggestion": "Use a typed action instead of a script URL.",
+      "component": "Link"
+    },
+    {
+      "rule_id": "ACTION003",
+      "severity": "error",
+      "category": "action-safety",
+      "path": "$.root.children[6]",
+      "message": "Domain phishing.example is not on the allowlist.",
+      "suggestion": "Add the domain to allowed_domains only after review.",
+      "component": "Link"
+    },
+    {
+      "rule_id": "BIND005",
+      "severity": "error",
+      "category": "data-binding",
+      "path": "$.root.children[7].binding",
+      "message": "Sensitive state 'user.password' is displayed without masking.",
+      "suggestion": "Mask sensitive values or do not render them.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "BIND001",
+      "severity": "error",
+      "category": "data-binding",
+      "path": "$.root.children[8].binding",
+      "message": "Binding references undeclared state 'account'.",
+      "suggestion": "Declare the state key or fix the binding.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "STRUCT003",
+      "severity": "warning",
+      "category": "structure",
+      "path": "$.root",
+      "message": "Column has no stable id.",
+      "suggestion": "Stable ids make diffs, tests and analytics reliable.",
+      "component": "Column"
+    },
+    {
+      "rule_id": "STRUCT007",
+      "severity": "warning",
+      "category": "structure",
+      "path": "$.root",
+      "message": "Root type 'Column' is not a Screen or Page.",
+      "suggestion": "Wrap the tree in a Screen so safe areas and titles apply.",
+      "component": "Column"
+    },
+    {
+      "rule_id": "STRUCT008",
+      "severity": "warning",
+      "category": "structure",
+      "path": "$.root.children[11]",
+      "message": "Card container has no children.",
+      "suggestion": "Remove the empty container or fill it.",
+      "component": "Card"
+    },
+    {
+      "rule_id": "I18N001",
+      "severity": "warning",
+      "category": "i18n",
+      "path": "$.root.children[12]",
+      "message": "Hardcoded string of 49 characters has no translation key.",
+      "suggestion": "Move copy behind a text_key for localization.",
+      "component": "Heading"
+    },
+    {
+      "rule_id": "A11Y006",
+      "severity": "warning",
+      "category": "accessibility",
+      "path": "$.root.children[13]",
+      "message": "Heading jumps from level 1 to level 3.",
+      "suggestion": "Use sequential heading levels for screen reader navigation.",
+      "component": ""
+    },
+    {
+      "rule_id": "A11Y007",
+      "severity": "warning",
+      "category": "accessibility",
+      "path": "$.root.children[1]",
+      "message": "Font size 9 is below the 12.0 minimum.",
+      "suggestion": "Use a readable type-scale step.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "CONTENT001",
+      "severity": "warning",
+      "category": "content",
+      "path": "$.root.children[1]",
+      "message": "Placeholder text was left in the generated UI.",
+      "suggestion": "Replace placeholder copy with real content.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "I18N001",
+      "severity": "warning",
+      "category": "i18n",
+      "path": "$.root.children[1]",
+      "message": "Hardcoded string of 101 characters has no translation key.",
+      "suggestion": "Move copy behind a text_key for localization.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "LAYOUT006",
+      "severity": "warning",
+      "category": "layout",
+      "path": "$.root.children[1]",
+      "message": "Absolute positioning can overlap content on other screen sizes.",
+      "suggestion": "Prefer flow layout (Column/Row/Stack).",
+      "component": "Text"
+    },
+    {
+      "rule_id": "TOKEN001",
+      "severity": "warning",
+      "category": "design-tokens",
+      "path": "$.root.children[1]",
+      "message": "color '#bbbbbb' does not come from the design token set.",
+      "suggestion": "Reference an approved token color.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "TOKEN002",
+      "severity": "warning",
+      "category": "design-tokens",
+      "path": "$.root.children[1]",
+      "message": "padding 7 is off the spacing token scale.",
+      "suggestion": "Use a spacing token value.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "TOKEN003",
+      "severity": "warning",
+      "category": "design-tokens",
+      "path": "$.root.children[1]",
+      "message": "border_radius 3 is off the radius token scale.",
+      "suggestion": "Use a radius token value.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "TOKEN004",
+      "severity": "warning",
+      "category": "design-tokens",
+      "path": "$.root.children[1]",
+      "message": "font_size 9 is off the type scale.",
+      "suggestion": "Use a type-scale token size.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "TOKEN005",
+      "severity": "warning",
+      "category": "design-tokens",
+      "path": "$.root.children[1]",
+      "message": "font_family 'Comic Sans' is not in the token set.",
+      "suggestion": "Use an approved font family token.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "SEC004",
+      "severity": "warning",
+      "category": "security",
+      "path": "$.root.children[2]",
+      "message": "Image loads from non-allowlisted domain tracker.unknown.example.",
+      "suggestion": "Serve images from an approved domain.",
+      "component": "Image"
+    },
+    {
+      "rule_id": "A11Y004",
+      "severity": "warning",
+      "category": "accessibility",
+      "path": "$.root.children[3]",
+      "message": "Touch target width 24 is below 44.",
+      "suggestion": "Give interactive elements at least a 44 unit target.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "ACTION008",
+      "severity": "warning",
+      "category": "action-safety",
+      "path": "$.root.children[4].action",
+      "message": "Payment action runs without a confirmation step.",
+      "suggestion": "Confirm amount and recipient before charging.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "ACTION007",
+      "severity": "warning",
+      "category": "action-safety",
+      "path": "$.root.children[6]",
+      "message": "Plain http link downgrades transport security.",
+      "suggestion": "Use https.",
+      "component": "Link"
+    },
+    {
+      "rule_id": "SEC003",
+      "severity": "warning",
+      "category": "security",
+      "path": "$.root.children[9]",
+      "message": "Sensitive input field is not masked.",
+      "suggestion": "Use a password input type with masking.",
+      "component": "TextField"
+    },
+    {
+      "rule_id": "STRUCT006",
+      "severity": "warning",
+      "category": "structure",
+      "path": "$.spec_version",
+      "message": "spec_version '9.9' is missing or unsupported (supported: 1.0, 1.1).",
+      "suggestion": "Pin the spec format version so renderers can migrate safely.",
+      "component": ""
+    },
+    {
+      "rule_id": "CONTENT003",
+      "severity": "info",
+      "category": "content",
+      "path": "$.root.children[12]",
+      "message": "Long all-caps text is hard to read and screen readers may spell it out.",
+      "suggestion": "Use sentence case.",
+      "component": "Heading"
+    },
+    {
+      "rule_id": "I18N003",
+      "severity": "info",
+      "category": "i18n",
+      "path": "$.root.children[1]",
+      "message": "Hardcoded currency or date format will not localize.",
+      "suggestion": "Bind a typed value and format it per locale.",
+      "component": "Text"
+    },
+    {
+      "rule_id": "A11Y009",
+      "severity": "info",
+      "category": "accessibility",
+      "path": "$.root.children[3]",
+      "message": "Button declares no accessibility role.",
+      "suggestion": "Set role (button, link, switch...) so assistive tech announces it correctly.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "A11Y009",
+      "severity": "info",
+      "category": "accessibility",
+      "path": "$.root.children[4]",
+      "message": "Button declares no accessibility role.",
+      "suggestion": "Set role (button, link, switch...) so assistive tech announces it correctly.",
+      "component": "Button"
+    },
+    {
+      "rule_id": "A11Y009",
+      "severity": "info",
+      "category": "accessibility",
+      "path": "$.root.children[5]",
+      "message": "Link declares no accessibility role.",
+      "suggestion": "Set role (button, link, switch...) so assistive tech announces it correctly.",
+      "component": "Link"
+    },
+    {
+      "rule_id": "A11Y009",
+      "severity": "info",
+      "category": "accessibility",
+      "path": "$.root.children[6]",
+      "message": "Link declares no accessibility role.",
+      "suggestion": "Set role (button, link, switch...) so assistive tech announces it correctly.",
+      "component": "Link"
+    }
+  ]
+}

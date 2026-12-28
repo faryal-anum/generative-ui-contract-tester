@@ -1,0 +1,16 @@
+{
+  "spec_id": "novapay-home",
+  "title": "NovaPay home dashboard (invented example brand)",
+  "source": "examples/good-finance-dashboard.json",
+  "score": 100,
+  "grade": "A",
+  "node_count": 18,
+  "max_depth": 4,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "info": 0,
+    "total": 0
+  },
+  "findings": []
+}
