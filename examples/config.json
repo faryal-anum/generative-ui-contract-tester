@@ -1,0 +1,11 @@
+{
+  "allowed_domains": [
+    "novapay.example",
+    "cdn.novapay.example"
+  ],
+  "max_breadth": 40,
+  "max_depth": 12,
+  "max_nodes": 400,
+  "min_contrast": 4.5,
+  "min_touch_target": 44
+}

@@ -1,0 +1,48 @@
+{
+  "colors": {
+    "border": "#cbd5e1",
+    "ink": "#0f172a",
+    "muted": "#475569",
+    "paper": "#ffffff",
+    "primary": "#1d4ed8",
+    "primary_soft": "#dbeafe",
+    "success": "#166534",
+    "success_soft": "#dcfce7",
+    "surface": "#f8fafc"
+  },
+  "font_families": [
+    "Inter",
+    "system-ui"
+  ],
+  "font_sizes": [
+    12,
+    14,
+    16,
+    18,
+    20,
+    24,
+    28,
+    32
+  ],
+  "radius": [
+    0,
+    8,
+    12,
+    16,
+    20,
+    24,
+    999
+  ],
+  "spacing": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48
+  ]
+}

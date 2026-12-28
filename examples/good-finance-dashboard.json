@@ -1,0 +1,279 @@
+{
+  "id": "novapay-home",
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "binding": "user.first_name",
+            "id": "greeting",
+            "props": {
+              "level": 1,
+              "style": {
+                "background": "#ffffff",
+                "color": "#0f172a",
+                "font_family": "Inter",
+                "font_size": 24
+              },
+              "text": "Good morning",
+              "text_key": "home.greeting"
+            },
+            "type": "Heading"
+          },
+          {
+            "action": {
+              "target": "/notifications",
+              "type": "navigate"
+            },
+            "id": "btn-notifications",
+            "props": {
+              "label": "Notifications",
+              "role": "button",
+              "style": {
+                "background": "#dbeafe",
+                "border_radius": 24,
+                "height": 48,
+                "width": 48
+              }
+            },
+            "type": "IconButton"
+          }
+        ],
+        "id": "appbar",
+        "props": {
+          "style": {
+            "background": "#ffffff",
+            "padding": 16
+          }
+        },
+        "type": "AppBar"
+      },
+      {
+        "children": [
+          {
+            "id": "balance-label",
+            "props": {
+              "style": {
+                "background": "#1d4ed8",
+                "color": "#ffffff",
+                "font_family": "Inter",
+                "font_size": 14
+              },
+              "text": "Total balance",
+              "text_key": "home.total_balance"
+            },
+            "type": "Text"
+          },
+          {
+            "binding": "account.balance",
+            "id": "balance-value",
+            "props": {
+              "style": {
+                "background": "#1d4ed8",
+                "color": "#ffffff",
+                "font_family": "Inter",
+                "font_size": 32
+              },
+              "text": "Balance",
+              "text_key": "home.balance"
+            },
+            "type": "Text"
+          },
+          {
+            "id": "balance-trend",
+            "props": {
+              "label": "Up this month",
+              "status": "success",
+              "status_text": "Up this month",
+              "style": {
+                "background": "#dcfce7",
+                "border_radius": 999,
+                "color": "#166534",
+                "font_size": 12,
+                "padding": 8
+              }
+            },
+            "type": "Badge"
+          }
+        ],
+        "id": "balance-card",
+        "props": {
+          "style": {
+            "background": "#1d4ed8",
+            "border_radius": 24,
+            "padding": 24
+          }
+        },
+        "type": "Card"
+      },
+      {
+        "children": [
+          {
+            "action": {
+              "target": "/send",
+              "type": "navigate"
+            },
+            "id": "btn-send",
+            "props": {
+              "focus_order": 1,
+              "label": "Send money",
+              "role": "button",
+              "style": {
+                "background": "#1d4ed8",
+                "border_radius": 16,
+                "color": "#ffffff",
+                "font_family": "Inter",
+                "font_size": 16,
+                "height": 52,
+                "width": 160
+              }
+            },
+            "type": "Button"
+          },
+          {
+            "action": {
+              "target": "/request",
+              "type": "navigate"
+            },
+            "id": "btn-request",
+            "props": {
+              "focus_order": 2,
+              "label": "Request money",
+              "role": "button",
+              "style": {
+                "background": "#dbeafe",
+                "border_radius": 16,
+                "color": "#1d4ed8",
+                "font_family": "Inter",
+                "font_size": 16,
+                "height": 52,
+                "width": 160
+              }
+            },
+            "type": "Button"
+          }
+        ],
+        "id": "quick-actions",
+        "props": {
+          "style": {
+            "gap": 12,
+            "padding": 16
+          }
+        },
+        "type": "Row"
+      },
+      {
+        "children": [
+          {
+            "id": "recent-heading",
+            "props": {
+              "level": 2,
+              "style": {
+                "background": "#ffffff",
+                "color": "#0f172a",
+                "font_family": "Inter",
+                "font_size": 20
+              },
+              "text": "Recent activity",
+              "text_key": "home.recent"
+            },
+            "type": "Heading"
+          },
+          {
+            "binding": "transactions",
+            "children": [
+              {
+                "action": {
+                  "target": "/transactions/1",
+                  "type": "navigate"
+                },
+                "id": "tx-1",
+                "props": {
+                  "label": "Groceries payment",
+                  "role": "button",
+                  "style": {
+                    "height": 56,
+                    "padding": 12
+                  }
+                },
+                "type": "ListItem"
+              },
+              {
+                "action": {
+                  "target": "/transactions/2",
+                  "type": "navigate"
+                },
+                "id": "tx-2",
+                "props": {
+                  "label": "Salary received",
+                  "role": "button",
+                  "style": {
+                    "height": 56,
+                    "padding": 12
+                  }
+                },
+                "type": "ListItem"
+              }
+            ],
+            "id": "recent-list",
+            "props": {
+              "label": "Recent transactions"
+            },
+            "type": "List"
+          },
+          {
+            "id": "promo-image",
+            "props": {
+              "alt": "Illustration of a savings goal growing over time",
+              "src": "https://cdn.novapay.example/promo.png",
+              "style": {
+                "border_radius": 20
+              }
+            },
+            "type": "Image"
+          },
+          {
+            "id": "help-link",
+            "props": {
+              "href": "https://novapay.example/help",
+              "label": "Visit the help centre",
+              "role": "link",
+              "style": {
+                "background": "#ffffff",
+                "color": "#1d4ed8",
+                "font_size": 16,
+                "height": 48
+              }
+            },
+            "type": "Link"
+          }
+        ],
+        "id": "recent-section",
+        "props": {
+          "style": {
+            "padding": 16
+          }
+        },
+        "type": "Section"
+      }
+    ],
+    "id": "screen-home",
+    "props": {
+      "title": "Home"
+    },
+    "type": "Screen"
+  },
+  "spec_version": "1.0",
+  "state": {
+    "account": {
+      "type": "object"
+    },
+    "transactions": {
+      "type": "array"
+    },
+    "user": {
+      "type": "object"
+    }
+  },
+  "title": "NovaPay home dashboard (invented example brand)"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "bad-generated-screen",
+  "root": {
+    "children": [
+      {
+        "id": "dup",
+        "props": {},
+        "type": "SparkleWidget"
+      },
+      {
+        "id": "dup",
+        "props": {
+          "style": {
+            "background": "#ffffff",
+            "border_radius": 3,
+            "color": "#bbbbbb",
+            "font_family": "Comic Sans",
+            "font_size": 9,
+            "padding": 7,
+            "position": "absolute",
+            "width": 90
+          },
+          "text": "<b>Win</b> $1,000.00 today, lorem ipsum TODO placeholder text that keeps going and going for everyone"
+        },
+        "type": "Text"
+      },
+      {
+        "id": "img-1",
+        "props": {
+          "src": "https://tracker.unknown.example/pixel.png"
+        },
+        "type": "Image"
+      },
+      {
+        "action": {
+          "type": "delete"
+        },
+        "id": "btn-delete",
+        "props": {
+          "onClick": "steal()",
+          "style": {
+            "height": 24,
+            "width": 24
+          }
+        },
+        "type": "Button"
+      },
+      {
+        "action": {
+          "type": "pay"
+        },
+        "id": "btn-pay",
+        "props": {
+          "label": "Pay now",
+          "style": {
+            "height": 48,
+            "width": 120
+          }
+        },
+        "type": "Button"
+      },
+      {
+        "id": "link-1",
+        "props": {
+          "href": "javascript:alert(1)",
+          "label": "Claim prize"
+        },
+        "type": "Link"
+      },
+      {
+        "id": "link-2",
+        "props": {
+          "href": "http://phishing.example/login",
+          "label": "Old site"
+        },
+        "type": "Link"
+      },
+      {
+        "binding": "user.password",
+        "id": "secret",
+        "props": {
+          "text": "secret"
+        },
+        "type": "Text"
+      },
+      {
+        "binding": "account.balance",
+        "id": "ghost",
+        "props": {
+          "text": "Balance"
+        },
+        "type": "Text"
+      },
+      {
+        "id": "field-password",
+        "props": {
+          "input_type": "text",
+          "label": "Password",
+          "role": "textbox"
+        },
+        "type": "TextField"
+      },
+      {
+        "id": "web-1",
+        "props": {
+          "url": "https://ads.unknown.example/banner"
+        },
+        "type": "WebView"
+      },
+      {
+        "children": [],
+        "id": "empty-card",
+        "props": {},
+        "type": "Card"
+      },
+      {
+        "id": "h1",
+        "props": {
+          "level": 1,
+          "text": "THIS IS A VERY LONG SHOUTING HEADING FOR EVERYONE"
+        },
+        "type": "Heading"
+      },
+      {
+        "id": "h3",
+        "props": {
+          "level": 3,
+          "text": "Skipped a level"
+        },
+        "type": "Heading"
+      }
+    ],
+    "props": {},
+    "type": "Column"
+  },
+  "spec_version": "9.9",
+  "state": {
+    "user": {
+      "type": "object"
+    }
+  },
+  "title": "Unsafe generated screen (deliberately broken example)"
+}
