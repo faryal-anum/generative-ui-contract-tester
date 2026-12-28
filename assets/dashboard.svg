@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#101a3a"/><stop offset="1" stop-color="#0a1428"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="260" fill="#2563eb" opacity="0.14"/>
+  <circle cx="60" cy="650" r="220" fill="#10b981" opacity="0.10"/>
+  <g stroke="#26325c" stroke-width="1" opacity="0.5">
+    <path d="M0 120 H1200"/><path d="M0 560 H1200"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="56" y="44" width="46" height="46" rx="13" fill="url(#primary)"/>
+  <path d="M68 67 l7 7 l13 -15" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="118" y="66" font-size="27" font-weight="800" fill="#f4f7ff">Generative UI Contract Tester</text>
+  <text x="118" y="90" font-size="14.5" fill="#9fb0d8">Validate agent-generated UI specs before they render — accessibility, safety, design tokens</text>
+  <g font-size="12" font-weight="700">
+    <rect x="872" y="48" width="128" height="30" rx="15" fill="#13224d" stroke="#2c3d78"/>
+    <text x="936" y="68" fill="#a9c1ff" text-anchor="middle">52 RULES</text>
+    <rect x="1012" y="48" width="132" height="30" rx="15" fill="#0d2b21" stroke="#175c43"/>
+    <text x="1078" y="68" fill="#7ee2b8" text-anchor="middle">ZERO DEPENDENCIES</text>
+  </g>
+
+  <!-- Phone 1: generated UI that passes -->
+  <g filter="url(#soft)">
+    <rect x="64" y="128" width="252" height="500" rx="38" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <rect x="76" y="140" width="228" height="476" rx="30" fill="#f8fafc"/>
+  </g>
+  <rect x="160" y="150" width="60" height="7" rx="3.5" fill="#cbd5e1"/>
+  <text x="96" y="196" font-size="13" fill="#64748b">Good morning</text>
+  <text x="96" y="220" font-size="20" font-weight="800" fill="#0f172a">NovaPay Home</text>
+  <circle cx="272" cy="206" r="17" fill="#dbeafe"/>
+  <path d="M266 206 a6 6 0 1 1 12 0 l2 5 h-16 z" fill="#1d4ed8"/><circle cx="272" cy="214" r="2.4" fill="#1d4ed8"/>
+  <rect x="92" y="240" width="196" height="118" rx="22" fill="url(#primary)"/>
+  <text x="112" y="270" font-size="12" fill="#bfdbfe">Total balance</text>
+  <text x="112" y="302" font-size="27" font-weight="800" fill="#ffffff">••• •••</text>
+  <rect x="112" y="318" width="92" height="22" rx="11" fill="#dcfce7"/>
+  <text x="158" y="333" font-size="11" font-weight="700" fill="#166534" text-anchor="middle">▲ Up this month</text>
+  <rect x="92" y="376" width="94" height="48" rx="15" fill="#1d4ed8"/>
+  <text x="139" y="405" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">Send</text>
+  <rect x="194" y="376" width="94" height="48" rx="15" fill="#dbeafe"/>
+  <text x="241" y="405" font-size="13.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">Request</text>
+  <text x="96" y="458" font-size="15" font-weight="800" fill="#0f172a">Recent activity</text>
+  <g font-size="12.5" fill="#334155">
+    <circle cx="112" cy="486" r="15" fill="#fef3c7"/><text x="112" y="491" text-anchor="middle" font-size="13">🛒</text>
+    <text x="138" y="491">Groceries payment</text>
+    <circle cx="112" cy="528" r="15" fill="#dcfce7"/><text x="112" y="533" text-anchor="middle" font-size="13">💼</text>
+    <text x="138" y="533">Salary received</text>
+    <circle cx="112" cy="570" r="15" fill="#e0e7ff"/><text x="112" y="575" text-anchor="middle" font-size="13">⚡</text>
+    <text x="138" y="575">Utility bill</text>
+  </g>
+  <rect x="96" y="130" width="188" height="0" fill="none"/>
+  <g font-size="11.5" font-weight="800">
+    <rect x="118" y="600" width="144" height="26" rx="13" fill="url(#mint)"/>
+    <text x="190" y="617" fill="#052e22" text-anchor="middle">✓ GATE PASSED · 100</text>
+  </g>
+
+  <!-- Arrow: spec to validator -->
+  <g stroke="#5b7bd5" stroke-width="2.5" fill="none" stroke-dasharray="1 7" stroke-linecap="round">
+    <path d="M330 300 H392"/><path d="M330 430 H392"/>
+  </g>
+  <text x="361" y="288" font-size="11" fill="#8ea6e0" text-anchor="middle">JSON spec</text>
+  <text x="361" y="456" font-size="11" fill="#8ea6e0" text-anchor="middle">A2UI-style tree</text>
+
+  <!-- Validation panel -->
+  <g filter="url(#soft)">
+    <rect x="404" y="128" width="452" height="500" rx="26" fill="#111a33" stroke="#2c3d78"/>
+  </g>
+  <text x="436" y="170" font-size="17" font-weight="800" fill="#f4f7ff">Contract validation</text>
+  <text x="436" y="193" font-size="12.5" fill="#9fb0d8">Deterministic · offline · runs in CI before render</text>
+
+  <!-- Score ring -->
+  <circle cx="500" cy="282" r="52" fill="none" stroke="#26325c" stroke-width="11"/>
+  <circle cx="500" cy="282" r="52" fill="none" stroke="url(#mint)" stroke-width="11" stroke-linecap="round"
+          stroke-dasharray="326.7" stroke-dashoffset="0" transform="rotate(-90 500 282)"/>
+  <text x="500" y="284" font-size="34" font-weight="800" fill="#f4f7ff" text-anchor="middle">100</text>
+  <text x="500" y="306" font-size="11" fill="#9fb0d8" text-anchor="middle">GRADE A</text>
+
+  <g font-size="13">
+    <text x="584" y="244" fill="#7ee2b8" font-weight="700">✓ 0 errors</text>
+    <text x="584" y="272" fill="#ffd479" font-weight="700">⚠ 0 warnings</text>
+    <text x="584" y="300" fill="#a9c1ff">18 nodes · depth 4</text>
+    <text x="584" y="328" fill="#a9c1ff">WCAG contrast checked</text>
+  </g>
+
+  <line x1="436" y1="362" x2="824" y2="362" stroke="#26325c"/>
+  <text x="436" y="392" font-size="12" font-weight="800" letter-spacing="1.5" fill="#8ea6e0">WHAT GETS CHECKED</text>
+  <g font-size="12.5" font-weight="600">
+    <rect x="436" y="406" width="176" height="34" rx="17" fill="#13224d" stroke="#2c3d78"/><text x="524" y="428" fill="#c7d6ff" text-anchor="middle">♿ Accessibility</text>
+    <rect x="624" y="406" width="200" height="34" rx="17" fill="#13224d" stroke="#2c3d78"/><text x="724" y="428" fill="#c7d6ff" text-anchor="middle">🛡 Unsafe actions</text>
+    <rect x="436" y="452" width="176" height="34" rx="17" fill="#13224d" stroke="#2c3d78"/><text x="524" y="474" fill="#c7d6ff" text-anchor="middle">🎨 Design tokens</text>
+    <rect x="624" y="452" width="200" height="34" rx="17" fill="#13224d" stroke="#2c3d78"/><text x="724" y="474" fill="#c7d6ff" text-anchor="middle">🔗 Data bindings</text>
+    <rect x="436" y="498" width="176" height="34" rx="17" fill="#13224d" stroke="#2c3d78"/><text x="524" y="520" fill="#c7d6ff" text-anchor="middle">▦ Layout safety</text>
+    <rect x="624" y="498" width="200" height="34" rx="17" fill="#13224d" stroke="#2c3d78"/><text x="724" y="520" fill="#c7d6ff" text-anchor="middle">🌍 i18n readiness</text>
+  </g>
+  <rect x="436" y="556" width="388" height="44" rx="12" fill="#0b1020" stroke="#26325c"/>
+  <text x="454" y="584" font-size="12.5" font-family="ui-monospace, Menlo, monospace" fill="#7ee2b8">$ generative-ui-contract-tester validate spec.json</text>
+
+  <!-- Phone 2: unsafe spec blocked -->
+  <g filter="url(#soft)">
+    <rect x="892" y="128" width="252" height="500" rx="38" fill="#0f172a" stroke="#7f1d2d" stroke-width="2"/>
+    <rect x="904" y="140" width="228" height="476" rx="30" fill="#171019"/>
+  </g>
+  <rect x="988" y="150" width="60" height="7" rx="3.5" fill="#4b3444"/>
+  <text x="924" y="198" font-size="18" font-weight="800" fill="#fda4af">Unsafe spec</text>
+  <text x="924" y="220" font-size="12" fill="#c4a3b2">Blocked before render</text>
+  <g font-size="12">
+    <rect x="920" y="240" width="196" height="52" rx="14" fill="#2a1420" stroke="#7f1d2d"/>
+    <text x="936" y="262" fill="#fda4af" font-weight="700">✗ ACTION001</text>
+    <text x="936" y="280" fill="#e7c9d4">javascript: URL in link</text>
+    <rect x="920" y="304" width="196" height="52" rx="14" fill="#2a1420" stroke="#7f1d2d"/>
+    <text x="936" y="326" fill="#fda4af" font-weight="700">✗ A11Y003</text>
+    <text x="936" y="344" fill="#e7c9d4">Contrast 1.92:1 — unreadable</text>
+    <rect x="920" y="368" width="196" height="52" rx="14" fill="#2a1420" stroke="#7f1d2d"/>
+    <text x="936" y="390" fill="#fda4af" font-weight="700">✗ ACTION004</text>
+    <text x="936" y="408" fill="#e7c9d4">Delete with no confirmation</text>
+    <rect x="920" y="432" width="196" height="52" rx="14" fill="#2a2013" stroke="#92600a"/>
+    <text x="936" y="454" fill="#ffd479" font-weight="700">⚠ TOKEN001</text>
+    <text x="936" y="472" fill="#eadfc9">Off-token color #bbbbbb</text>
+    <rect x="920" y="496" width="196" height="52" rx="14" fill="#2a1420" stroke="#7f1d2d"/>
+    <text x="936" y="518" fill="#fda4af" font-weight="700">✗ BIND005</text>
+    <text x="936" y="536" fill="#e7c9d4">Password shown unmasked</text>
+  </g>
+  <g font-size="11.5" font-weight="800">
+    <rect x="938" y="566" width="160" height="26" rx="13" fill="url(#amber)"/>
+    <text x="1018" y="583" fill="#3a2403" text-anchor="middle">⛔ GATE FAILED · EXIT 1</text>
+  </g>
+
+  <text x="600" y="660" font-size="12.5" fill="#7186b8" text-anchor="middle">Faryal Anum — Software Engineer and Graphic Designer</text>
+</svg>
